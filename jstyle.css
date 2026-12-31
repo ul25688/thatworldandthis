@@ -1,0 +1,383 @@
+ /*FINAL PROJECT*/
+
+ /*      LARGE SCREENS      */
+ /* These styles apply to large screens */
+
+ .jmenu {
+    width: 40%;
+    margin: 2px auto;
+    text-align: center;
+    overflow: hidden;
+ }
+
+ .jmenu ul {
+    display: flex;
+    justify-content: center;
+    padding: 2px 0 2px 0;
+    margin: 0;
+    flex-wrap: wrap;
+ }
+
+ .jmenu li {
+    list-style-type: none;
+    font-size: 1.2rem;
+ }
+
+ .jmenu a {
+    color: #FFFFFF;
+    text-decoration: none;
+    display: block;
+    padding: 5px 10px;
+    border: solid 0px #186318;
+ }
+
+ .jmenu a:hover {
+    background-color: #A41E22;
+ }
+
+ header {
+    background-color: #165A16;
+    padding: 5px;
+    margin: 0 auto;
+ }
+
+ .disclaimer p{
+   text-align:center;
+   color: #f6590a;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ }
+
+ .history,
+ .asado,
+ .museum {
+    clear: both;
+ }
+
+ h1 {
+    width: 48%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin: 0 auto 5px auto;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+ }
+
+ h2 {
+    color: #A41E22;
+    background-color: transparent;
+    font-family: Papyrus, "Brush Script MT", Monaco;
+    text-align: center;
+ }
+
+ p {
+    text-align: left;
+    color: #3B2F2F;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ }
+
+ .jokeContainer{
+    margin: 0 auto;
+    width: 40%;
+ }
+
+ .jokeButton{
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #f6590a;
+    color: white;
+    border-radius: 5px;
+    font-weight:bold;
+ }
+
+  .jokeButton:hover{
+    background-color: #d84e08;
+ }
+
+  .jokeText{
+    display:block;
+    margin: 20px auto 0 auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    color:#555;
+    text-align:center;
+ }
+
+  .searchInstruction{
+    display: block;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+    background-color: #f6590a;
+    color:white;
+    text-align:center;
+}
+
+  .searchBox{
+    display: flex;
+    justify-content: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+   #searchInput, #searchButton{
+    font-size: 16px;
+    padding:10px 15px;
+}
+
+/* remove default padding and keep bullets visible */
+  .jokeListItems {
+    padding-left: 20px; /* standard indent for bullets */
+    list-style-position: outside; /* bullets appear outside the text */
+    text-align: left; /* left-align text */
+    margin-top: 20px;
+}
+
+/* spacing and font for each joke */
+  .jokeListItems li {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', Arial, sans-serif;
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+   #jokeImage {
+    width: 600px;
+    height: auto;
+    display: block;
+    margin: 10px auto 0 auto;
+    }
+
+ .wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 0 15px;
+    flex-wrap: wrap;
+ }
+
+ article:not(.articleTable):not(.articleForm):not(.articleVideo) {
+    width: 30%;
+    padding: 20px;
+    background-color: #F4E4C1;
+ }
+
+ .jtableTitle {
+    clear: both;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-indent: 5%;
+    max-width: 100%;
+    height: auto;
+ }
+
+ .jtable {
+    width: 90%;
+    border-collapse: collapse;
+    background-color: #FFF8E1;
+    color: #3B3B3B;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+ }
+
+ .jtable th {
+    background-color: #F2B272;
+    /* warm soft orange */
+    color: #3B3B3B;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 1.1rem;
+    padding: 10px;
+    border: 2px solid #A85C1A;
+ }
+
+ .jtable td {
+    padding: 10px;
+    border: 2px solid #A85C1A;
+    text-align: left;
+ }
+
+ tbody td:nth-child(odd) {
+    text-align: center;
+ }
+
+ .jformTitle {
+    color: #186318;
+    text-align: center;
+    max-width: 100%;
+    height: auto;
+ }
+
+ .jform {
+    clear: both;
+    background-color: #FEF3CD;
+    color: #3B2F2F;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width: 450px;
+    min-height: 350px;
+    border-radius: 10%;
+    margin: 0 auto;
+    padding: 1rem;
+    max-width: 100%;
+
+ }
+
+ .jvideoTitle {
+    clear: both;
+    width: 42%;
+    margin-left: 35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    max-width: 100%;
+    height: auto;
+ }
+
+ .jvideo {
+    display: block;
+    margin-left: 35px;
+    max-width: 100%;
+    height: auto;
+ }
+
+ .videoContainer {
+    position: relative;
+    padding-bottom: 56.25%;
+    /* 16:9 ratio */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+ }
+
+ .videoContainer iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+ }
+
+ footer {
+    background-color: #165A16;
+    padding: 5px;
+    margin: 0 auto;
+    color: #FFFFFF;
+    text-align: center;
+ }
+
+ footer a:link {
+    color: #ffff00;
+ }
+
+ footer a:visited {
+    color: #FFEAC2;
+ }
+
+ footer a:hover {
+    color: #8BFDFD;
+ }
+
+ footer a:active {
+    color: #FDBB49;
+ }
+
+ img {
+    max-width: 100%;
+    height: auto;
+ }
+
+ .jMap,
+ .jSandDunes,
+ .jEcon {
+    float: right;
+    padding-left: 3px;
+    padding-right: 3px;
+    overflow: auto;
+    border-radius: 8%;
+ }
+
+ .jAsado,
+ .jBurritos,
+ .jMenudo {
+    float: right;
+    padding-left: 3px;
+    padding-right: 3px;
+    overflow: auto;
+    border-radius: 8%;
+ }
+
+ .jMuseum,
+ .jCathedral,
+ .jPark {
+    float: right;
+    padding-left: 3px;
+    padding-right: 3px;
+    overflow: auto;
+    border-radius: 8%;
+ }
+
+
+ /*      MEDIUM SCREENS      */
+ @media (min-width:768px) and (max-width:991px) {
+    article:not(.articleTable):not(.articleForm):not(.articleVideo) {
+       width: 45%;
+       padding: 10px;
+       background-color: #F4E4C1;
+    }
+
+    .jformTitle,
+    .jform,
+    .jvideo {
+       margin: 0 auto;
+       width: 90%;
+       height: auto;
+    }
+
+    .jvideoTitle {
+       width: 70%;
+       margin: 0 auto;
+    }
+
+ }
+
+ /*      SMALL SCREENS     */
+ @media (max-width:768px) {
+    article:not(.articleTable):not(.articleForm):not(.articleVideo) {
+       width: 90%;
+       padding: 10px;
+       background-color: #F4E4C1;
+    }
+
+    h1 {
+       font-size: 1.5rem;
+       width: auto;
+    }
+
+    .jmenu {
+       width: auto;
+    }
+
+    .jformTitle,
+    .jform,
+    .jvideo {
+       margin: 0 auto;
+       width: 90%;
+       height: auto;
+    }
+
+    .jvideoTitle {
+       width: 99%;
+       margin: 0 auto;
+    }
+
+    .headerContainer {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       padding: 5px 10px;
+       flex-wrap: wrap;
+    }
+
+    .headerContainer>* {
+       flex-shrink: 1;
+       /* let h1 and menu shrink if needed */
+       min-width: 0;
+       /* prevent overflow */
+    }
+ }
