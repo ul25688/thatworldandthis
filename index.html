@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+   <meta charset="UTF-8">
+   <title>That World And This</title>
+   <script src="scripts.js"></script>
+   <link rel="stylesheet" href="style.css">
+   
+
+   <style>
+      /*Internal CSS Stylesheet*/
+      h2.highlight {
+         background-color: #B8BC86;
+      }
+
+      .indent {
+         text-indent: 20%;
+      }
+
+      #shape {
+         list-style-type: square;
+      }
+
+      /*CSS Grid*/
+      .item1 {
+         grid-area: item1;
+      }
+
+      .item2 {
+         grid-area: item2;
+      }
+
+      .item3 {
+         grid-area: item3;
+      }
+
+      .item4 {
+         grid-area: item4;
+      }
+
+      .item5 {
+         grid-area: item5;
+      }
+
+      .item6 {
+         grid-area: item6;
+      }
+
+      .wrapper {
+         display: grid;
+         grid-template-columns: auto auto auto;
+         grid-template-rows: 1fr 1fr;
+         grid-template-areas:
+            'item1 item2 item3'
+            'item1 item5 item6';
+         gap: 10px;
+         padding: 10px;
+         border: solid 1px #B048B5;
+      }
+
+      .wrapper>div {
+         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+         text-align: center;
+         color: #808000;
+         background-color: #F0FFFF;
+         padding: 5px;
+      }
+
+      .item4 {
+         display: none;
+      }
+
+      .hapticVest {
+         display: block;
+         margin: auto;
+         padding-top: 25px;
+         clear: both;
+      }
+
+      h3 {
+         font-family: Papyrus, "Brush Script MT", Monaco;
+      }
+
+      .table {
+         background-color: transparent;
+      }
+
+      .hearingLossStats,
+      .hearingLossStats td {
+         border: solid 0.5px #B048B5;
+         border-collapse: collapse;
+         background-color: #F0FFFF;
+      }
+
+      .hearingLossStats td {
+         text-align: center;
+         padding: 5px;
+      }
+
+      .statsFoot td {
+         text-align: left;
+      }
+
+
+      .schools ol {
+         list-style-type: upper-alpha;
+      }
+
+      .schools ul {
+         list-style-type: square;
+      }
+
+      .primaryMenu {
+         width: 90%;
+         margin: 20px auto;
+         border: solid 5px #C69B01;
+         text-align: center;
+         background-color: #FEF3CD;
+      }
+
+      .primaryMenu ul {
+         display: flex;
+         justify-content: center;
+         padding: 5px;
+         margin: 0;
+      }
+
+      .primaryMenu li {
+         list-style-type: none;
+      }
+
+      .primaryMenu a {
+         color: #1E4C0A;
+         text-decoration: none;
+         display: block;
+         width: 100px;
+         padding: 10px;
+         border: solid 0px red;
+      }
+
+      .primaryMenu a:hover {
+         background-color: #D092D3;
+         color: #FFFFF0;
+      }
+
+      form {
+         background-color: #FEF3CD;
+         color: #800000;
+         margin: 10px;
+         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+         width: 800px;
+         height: 800px;
+         border-radius: 10%;
+         padding-left: 50px;
+
+      }
+
+      .formTitle {
+         text-align: center;
+         margin: 50px 0 0 0;
+         padding: 10px;
+      }
+
+
+      input[type=submit],
+      input[type=reset] {
+         width: 60px;
+         background-color: #E0E0FF;
+         padding: 5px;
+         border: solid 2px black;
+         margin: 5px;
+      }
+
+      input[type=range] {
+         width: 150px;
+         padding: 10px;
+         margin: 5px;
+      }
+
+
+      fieldset {
+         max-width: 600px;
+      }
+
+
+
+      .media {
+         position: relative;
+         padding-bottom: 56.25%;
+         padding-top: 30px;
+         height: 0;
+         overflow: hidden;
+      }
+
+      .media iframe {
+         position: absolute;
+         top: 0;
+         left: 0;
+         width: 100%;
+         height: 100%;
+      }
+   </style>
+
+</head>
+
+<body style="background-color:#EBF4FA;">
+
+   <header>
+      <nav class="primaryMenu">
+         <ul>
+            <li><a href="#"><strong>Home</strong></a></li>
+            <li><a href="#"><strong>About</strong></a></li>
+            <li><a href="#"><strong>People</strong></a></li>
+            <li><a href="#"><strong>Fun Facts</strong></a></li>
+            <li><a href="#"><strong>Resources</strong></a></li>
+         </ul>
+      </nav>
+   </header>
+
+   <h1>Six Extraordinary Gallaudet Alumni</h1>
+   <p class="indent"><a
+         href="https://gallaudet.edu/museum/celebrating-150-years/visionary-leaders-fifteen-extraordinary-gallaudet-alumni/"
+         target=_blank>Fifteen extraordinary Gallaudet alumni</a> were chosen to be honored each month as Gallaudet
+      University celebrated its sesquicentennial anniversary, Celebrating 150 Years of Visionary Leadership, from
+      September 2013 to November 2014. Below, I introduce seven of them, showcasing the wide range of work and fields to
+      which these remarkable individuals have dedicated themselves, along with the lasting impact of their
+      contributions.</p>
+
+   <img class="img-right1" src="images/aslAlphabetOriginal.jpg" alt="ASL alphabet" width="200px">
+
+   <!--Each paragraph should be at least 8 sentences long.-->
+   <!--Use the <a> element to link to another website-->
+   <!--Include one unordered list with four list items. -->
+
+   <h2 class="highlight">Jack R. Gannon (1936-2022)</h2>
+
+   <p class="indent">Jack R. Gannon was born in West Plains, Missouri, in 1936 and became deaf at 8 due to spinal
+      meningitis. He graduated from Gallaudet University in 1959 with a Bachelor of Science degree in Education. Gannon
+      authored many influential books on Deaf culture and history, including
+      <em>Deaf Heritage: A Narrative History of Deaf America</em>, <em>The Week the World Heard Gallaudet</em>, and he
+      co-authored <em>Deaf Eyes: A Pictorial History</em>. His most recent work,
+      <em>World Federation of the Deaf: A History</em>, provides a comprehensive overview of the first 50 years of the
+      Federation’s existence. In addition to his writing, Gannon curated <em>History Through Deaf Eyes</em>, a traveling
+      exhibit that captured nearly 200 years of Deaf American history. Throughout his life, Gannon received numerous
+      awards, including an honorary doctorate from Gallaudet University in 1988. He was widely recognized for his vision
+      and contributions. One of several people who nominated him as a Visionary Leader wrote: “I cannot imagine anyone
+      more visionary than Jack R. Gannon. He had the foresight to see what documentation of Deaf lives could mean to the
+      wider world. His contributions to the nation and the world have made life better for Deaf people.” Another
+      nominator shared: “Jack recognized the need for some kind of documentation of the multi-faceted history of the
+      Deaf as a unique minority group with its distinctive visual culture.”</p>
+
+   <div class="schools">
+      <h3>Five Oldest Deaf Residential Schools in the US and Notable Alumni</h3>
+      <ol>
+         <li>American School for the Deaf, Hartford, CT (est. 1817)
+            <ul>
+               <li>Alice Cogswell, inspiration for the school's founding</li>
+               <li>John Flournoy, helped establish the Georgia School for the Deaf</li>
+               <li>John B. Hotchkiss, first Deaf professor at Gallaudet University</li>
+            </ul>
+         </li>
+         <li>Kentucky School for the Deaf, Danville, KY (est. 1823)</li>
+         <li>Ohio School for the Deaf, Columbus, OH (est. 1829)</li>
+         <li>Illinois School for the Deaf, Jacksonville, IL (est. 1839)</li>
+         <li>Virginia School for the Deaf and the Blind, Staunton, VA (est. 1839)</li>
+      </ol>
+   </div>
+
+
+
+   <h2>Arthur A. Kruger (1911–1992)</h2>
+
+   <p>Born in 1911 and raised in Philadelphia, Arthur “Art” A. Kruger became deaf at 3. Known as the Father of the
+      American Athletic Association of the Deaf (AAAD)—the predecessor of the U.S. Deaf Sports Federation (USDSF)—Kruger
+      was instrumental in organizing deaf sports clubs into regional networks across the country. He helped generate
+      national interest in deaf sports through his writing and tireless efforts to promote visibility and support.
+      Kruger was also widely recognized for helping the U.S. participate in the World Games for the Deaf—now known as
+      the Deaflympics—through both his writing and extensive network within the field of deaf sports. He collaborated
+      with coaches at residential schools for deaf students and public high schools to identify outstanding deaf
+      athletes for international competitions. Kruger also developed strong relationships with coaches and trainers who
+      worked with him to build powerhouse U.S. teams that competed in various sporting events. Over the years, he raised
+      approximately $2 million for U.S. athletes and led many teams to the international games, including the first U.S.
+      team in 1957. During his retirement, Kruger compiled 13 volumes of deaf sports material, known as the Arthur A.
+      Kruger Papers, consisting of 25,500 pages of correspondence, articles, program books, brochures, statistics,
+      photographs, and other documents. These works were never formally published. His wife, Eva Kruger, later donated
+      the entire collection to the Gallaudet University Archives, where it is now available to researchers.</p>
+
+   <img class="img-left" src="images/aslAlphabetReducedSize.jpg" alt="ASL alphabet reduced size" width="250px">
+
+   <h2>Alice Lougee Hagemeyer (1934–)</h2>
+
+   <p>Alice Lougee Hagemeyer received her early education at the Nebraska School for the Deaf (NSD) in Omaha. Library
+      services at the school were minimal—there was no librarian, and teachers offered little guidance in helping
+      students use public library resources. Young readers with a passion for books had to settle for occasional visits
+      from a bookmobile. When Hagemeyer entered Gallaudet in 1952, one of her first assignments was to visit the nearby
+      public library. It was her first real exposure to such a large collection of reading materials—and her first
+      encounter with the Dewey Decimal Classification System. That experience sparked a lifelong passion for libraries.
+      She began her career at the District of Columbia Public Library (DCPL) after graduating from Gallaudet University
+      in 1957 and served until 1991 as the librarian for the Deaf community. In 1974, she pursued a master’s degree in
+      library and information science at the University of Maryland—a decision that would shape her lifelong advocacy.
+      "At that time, deaf people did not know what the library had to offer them," Hagemeyer said. Her efforts changed
+      that reality: thanks to her leadership, public libraries became more aware of the needs of Deaf patrons and began
+      implementing services to better serve this often-overlooked community. While pursuing her graduate degree,
+      Hagemeyer wrote two handbooks: <em>Deaf Awareness Handbook for Public Librarians</em> and
+      <em>The Public Library Talks to You</em> (aimed at Deaf library users). She also created
+      <em>The Red Notebook</em>, a resource distributed to all DCPL branches. This guide helped Deaf patrons learn about
+      available library programs, products, and services—and encouraged their participation in library activities. The
+      Red Notebook also served as a practical primer for libraries on how to provide efficient, cost-effective services
+      to the Deaf community.
+      In addition to her publications, Hagemeyer initiated two significant annual events:
+   </p>
+
+   <ul>
+      <li>Laurent Clerc and Thomas H. Gallaudet Week (early December) to honor two pioneers of Deaf education</li>
+      <li>Deaf History Month (March 13 to April 15), now celebrated nationwide</li>
+   </ul>
+
+   <h2>Gertrude Scott Galloway (1930–2014)</h2>
+
+   <p>Born to deaf parents in Washington, D.C., Gertrude Scott Galloway began her career during a time when the
+      abilities of deaf women were often overlooked or dismissed. The Women’s Liberation Movement of the 1970s created
+      new opportunities for ambitious women like Galloway to demonstrate their value. Her guiding philosophy was simple
+      yet powerful: to prove your capability, set ego aside, listen to others, and work as part of a team. Galloway
+      broke numerous barriers throughout her life. She was:</p>
+
+   <ul id="shape">
+      <li>the first woman elected president of the National Association of the Deaf (NAD)</li>
+      <li>the first deaf superintendent of the Marie H. Katzenbach School for the Deaf (MKSD) in Trenton, New Jersey
+      </li>
+      <li>the first woman president of the Conference of Educational Administrators of Schools and Programs for the Deaf
+      </li>
+      <li>the first woman president of Deaf Seniors of America, Inc.</li>
+   </ul>
+
+   <p>As NAD president beginning in 1980, Galloway focused on building political momentum for equal communication access
+      to television for the deaf community. At the time, networks like NBC, PBS, and ABC had begun offering closed
+      captioning, but CBS had not. Galloway organized a nationwide rally protesting CBS’s exclusion of deaf audiences.
+      The pressure worked—in 1982, CBS began adding captions to some of its programs.
+      In recognition of her leadership, President Ronald Reagan appointed her in 1986 to chair the Pre-College Committee
+      of the National Commission on Education of the Deaf. The commission’s final report,
+      <em>Toward Equality: Education of the Deaf</em>, delivered key recommendations to Congress for improving education
+      for deaf and hard of hearing individuals nationwide.
+   </p>
+
+   <img class="img-right2" src="images/aslAlphabetSquare.png" alt="ASL alphabet square version" width="300px">
+
+   <h2>Olof Hanson (1862–1933)</h2>
+
+   <p>Olof Hanson, believed to be America’s first deaf architect, was a visionary leader who championed civil rights for
+      the Deaf community long before such advocacy became widespread. Born in Sweden, Hanson later moved with his family
+      to a farm near Willmar, Minnesota. He became deaf during his teenage years. After graduating from Gallaudet
+      University, Hanson traveled to Europe to study architecture. He returned to the U.S. and established his own
+      architectural practice in Faribault, Minnesota, in 1894. Over the course of his career, he designed 54 buildings,
+      including homes, businesses, churches, and schools. His most notable projects include the schools for the deaf in
+      North Dakota, Mississippi, and Illinois, as well as Dawes House at Gallaudet. Hanson’s architectural style was a
+      forerunner of today’s <strong>DeafSpace</strong> principles, which emphasize openness and natural light to support
+      visual communication. His innovative work earned him a place on the National Register of Historic Places, and a
+      street leading to the Minnesota State Academy for the Deaf (MSAD) was renamed Olof Hanson Drive in his honor. In
+      addition to his professional achievements, Hanson recognized the lack of spiritual services for the Deaf
+      community. In his later years, he devoted himself to religious outreach, providing Sunday school services to Deaf
+      congregations in Tacoma and Seattle, Washington; Portland, Oregon; and Vancouver, British Columbia, Canada. He
+      became a deacon in 1924 and was ordained a priest in 1929. Reflecting on his legacy, Dr. J. L. Smith wrote in the
+      <em>Deaf Oklahoman</em> (December 1933): “The life of Olof Hanson is an inspiration to the deaf. He lived a life
+      of usefulness, helpfulness, and kindliness, so he proved that deafness is not a barrier to success in the hearing
+      world of business when one has ability, character, and perseverance.”</p>
+
+   <h3>Accessibility Tools and Resources for the Deaf and Hard of Hearing</h3>
+
+   <div class="wrapper">
+      <div class="item1">A <strong>haptic vest </strong> for deaf concertgoers uses haptic technology to translate sound
+         into vibrations felt on the body, providing a unique and immersive musical experience.
+         <img class="hapticVest" src="images/hapticVest.jpg" alt="Haptic Vest" width="180px">
+      </div>
+
+      <div class="item2">A <strong>video relay service (VRS)</strong> is a video telecommunication service that allows
+         deaf, hard-of-hearing, and speech-impaired individuals to communicate over video telephones and similar
+         technologies with hearing people in real-time, via a sign language interpreter. </div>
+
+      <div class="item3"><strong>Closed captioning (CC) </strong>is the process of displaying text on a television,
+         video screen, or other visual display to provide additional or interpretive information, where the viewer is
+         given the choice of whether the text is displayed.</div>
+
+      <div class="item4"></div>
+
+      <div class="item5">A <strong>cochlear implant</strong> is a surgically implanted neuroprosthesis that provides a
+         person who has moderate-to-profound sensorineural hearing loss with sound perception.</div>
+
+      <div class="item6"><strong>Schools for the Deaf </strong>are educational institutions specifically designed to
+         support the learning and development of deaf and hard-of-hearing students.</div>
+   </div>
+
+
+   <h2>Andrew Foster (1925–1987)</h2>
+
+   <p>Andrew Foster, widely known as the “Father of Deaf Education in Africa,” was a pioneering missionary, educator,
+      and advocate who transformed educational opportunities for deaf individuals across the African continent. Born in
+      Ensley, Alabama, Andrew Foster became deaf at 11 after contracting spinal meningitis. During his childhood,
+      educational opportunities for African Americans were severely limited—typically only up to the sixth grade. Due to
+      racial segregation, Foster attended the Alabama School for the Colored Deaf in Talladega. Determined to pursue
+      further education, he moved to Flint, Michigan at age 17 to live with his aunt. There, he attended the Michigan
+      School for the Deaf, reaching the eighth grade. While working in auto factories and restaurants in Chicago and
+      Detroit, Foster took night classes and correspondence courses. In 1950, he earned a diploma in accountancy and
+      business administration from the Detroit Institute of Commerce, and a year later, received his high school diploma
+      at the age of 26. Despite facing repeated rejections due to his race, Foster was finally accepted to Gallaudet
+      University in 1951 with a full scholarship. In doing so, he became the first African American to earn a Bachelor
+      of Arts degree from Gallaudet. He later earned two master’s degrees: a Master’s in Education (1955) from Eastern
+      Michigan University, and a Master’s in Christian Mission (1956) from Seattle Pacific College in Washington.
+      Foster’s calling to become a missionary began as a teenager after hearing a visiting speaker from Jamaica at his
+      Sunday school. In 1957, he arrived in Africa, where deaf education was nearly nonexistent—only 12 deaf schools
+      existed on the entire continent, mostly in North Africa and apartheid-era South Africa. Foster founded the first
+      deaf school in Accra, Ghana, serving 80 children and adults. He directed the school until 1965. Over time, Foster
+      founded a total of 32 schools for the deaf in 13 African countries. Tragically, Andrew Foster died in a plane
+      crash in Rwanda in December 1987, while en route to Kenya. Yet, his vision lives on. The Christian Mission for the
+      Deaf, the organization he founded, continues to establish schools and support deaf communities across Africa. In
+      October 2004, Gallaudet University honored Foster’s extraordinary legacy by naming an auditorium after him,
+      recognizing his enduring role as a trailblazer in deaf education and a champion of hope, opportunity, and access.
+   </p>
+
+   <div>
+      <h2 class="table">Table. Percentages and Adjusted Standard Errors of Adults Aged 18 and Over with Any Hearing Loss
+         in the Five Most Populous U.S. States, 2014-2016</h2>
+
+      <table class="hearingLossStats">
+         <thead>
+            <tr>
+               <th>State</th>
+               <th>Percent</th>
+               <th>Adjusted Standard Errors</th>
+               <th>Population: 2020 Census</th>
+            </tr>
+         </thead>
+
+         <tbody>
+            <tr>
+               <td>California</td>
+               <td>12.3</td>
+               <td>0.47</td>
+               <td>39,538,223</td>
+            </tr>
+
+            <tr>
+               <td>Texas</td>
+               <td>16.0</td>
+               <td>0.64</td>
+               <td>29,145,505</td>
+            </tr>
+
+            <tr>
+               <td>Florida</td>
+               <td>13.6</td>
+               <td>0.72</td>
+               <td>21,538,187</td>
+            </tr>
+
+            <tr>
+               <td>New York</td>
+               <td>12.6</td>
+               <td>0.62</td>
+               <td>20,201,249</td>
+            </tr>
+
+            <tr>
+               <td>Pennsylvania</td>
+               <td>15.4</td>
+               <td>0.88</td>
+               <td>13,002,700</td>
+            </tr>
+         </tbody>
+
+         <tfoot class="statsFoot">
+            <tr>
+               <td rowspan="2" style="text-align:center">Sources</td>
+               <td colspan="3">Blackwell, DL and Norris, T. (2017, October). Any Hearing Loss by State: Estimates from
+                  the National Health Interview Survey, United States, 2014–2016. National Center for Health Statistics.
+               </td>
+               <!--<td></td>
+            <td></td>-->
+            </tr>
+            <tr>
+               <!--<td></td>-->
+               <td colspan="3">Tikkanen, A. (n.d.). <a
+                     href="https://www.britannica.com/topic/largest-U-S-state-by-population" target=_blank>List of U.S.
+                     States by Population.</a> Britannica. </td>
+               <!--<td></td>
+            <td></td>-->
+            </tr>
+         </tfoot>
+
+      </table>
+   </div>
+
+   <h2>Bernard Bragg (1928–2018)</h2>
+
+   <p>Born in 1928 in New York City to deaf parents, Bernard Bragg grew up immersed in Deaf culture. He graduated from
+      the New York School for the Deaf and later attended Gallaudet University, where he studied theatre—a passion that
+      would shape the rest of his life. He directed countless productions during his time at Gallaudet, and even after
+      graduation, his heart remained with the stage. He went on to teach at the California School for the Deaf in
+      Berkeley, sharing his love of performance with the next generation. A pivotal moment came one night in San
+      Francisco, when Bragg saw a performance by the world-renowned mime Marcel Marceau. Deeply inspired, Bragg
+      approached Marceau and demonstrated his own natural gift for voiceless performance. Impressed, Marceau invited
+      Bragg to study with him in Paris—an opportunity that Bragg eagerly accepted that very summer. Bragg’s training in
+      Paris opened doors. He began performing on stages at colleges and universities across the country and later
+      appeared on public television station KQED as the lead in <em>The Quiet Man</em> (1958–1961), becoming America’s
+      first deaf professional performer. Throughout his career, Bragg contributed his talents to numerous groundbreaking
+      projects that advanced Deaf art and representation, including the acclaimed film <em>My Name is Jonah</em> (1979).
+      His solo work, <em>Theatre in the Sky</em>, not only captivated audiences but also raised $55,000, which he
+      donated to the National Association of the Deaf and the World Federation of the Deaf (WFD). Bragg was more than a
+      performer—he was a visionary, a mentor, and a trailblazer who helped redefine how the world views Deaf talent and
+      storytelling. His legacy continues to inspire generations of Deaf artists and audiences around the world.</p>
+
+   <img class="img-last" src="images/aslAlphabetOriginal.jpg" alt="ASL alphabet" width="800px">
+   <br>
+
+   <!--GIF -->
+   <h3>Learn How to Spell Love in ASL!</h3>
+
+   <div style="background:url('images/aslLoveGIF.gif'); width:140px; height:328px;">
+   </div>
+   <br>
+
+   <!--Media-->
+
+   <div class="media">
+
+      <iframe
+         src="https://docs.google.com/presentation/d/e/2PACX-1vRgtbv2NBTPwucEO6fBzukLfGobBpivJw3_NOP6LBcrctwYXc7OiVd17m7lCZei2ci8AXv4rzJwz01j/pubembed?start=true&loop=true&delayms=10000"
+         frameborder="0" width="1280" height="749" allowfullscreen="true" mozallowfullscreen="true"
+         webkitallowfullscreen="true"></iframe>
+      <br>
+
+   </div>
+   <br>
+
+   <div id="deafResources"></div>
+
+   <!--Form-->
+
+   <form method="post" action="https://gophp.w3spaces.com/contactA.php">
+
+      <h3 class="formTitle">Interact With Us!</h3>
+
+      <!-- Q1: text field-->
+
+      <label for="name">Nickname</label>
+      <br>
+      <input type="text" id="name" name="name">
+      <br><br>
+
+      <!-- Q2: Datalist with a fieldset and legend-->
+
+      <fieldset>
+         <legend>Select a common tool or technology used by deaf people:</legend>
+         <input list="commonTech" name="subject">
+         <datalist id="commonTech">
+            <option value="Video Relay Service (VRS)">
+            <option value="Hearing Aid">
+            <option value="Cochlear Implant">
+            <option value="Text Telephone (TTY)">
+            <option value="Captioning/Subtitles">
+         </datalist>
+      </fieldset>
+      <br>
+
+      <!-- Q3: 1 set of radio buttons-->
+
+      <fieldset>
+         <legend>Which country’s sign language had a major influence on the development of ASL?</legend>
+         <input type="radio" id="australia" name="country" value="Australia" onchange="influenceNo()">
+         <label for="australia">Australia</label><br>
+         <input type="radio" id="france" name="country" value="France" onchange="correctAnswer()">
+         <label for="france">France</label><br>
+         <input type="radio" id="germany" name="country" value="Germany" onchange="influenceNo()">
+         <label for="germany">Germany</label><br>
+         <input type="radio" id="scotland" name="country" value="Scotland" onchange="influenceNo()">
+         <label for="scotland">Scotland</label>
+      </fieldset>
+
+      <p id="response"></p><br>
+
+
+      <!-- Q4: 1st new input type: dropdown menu-->
+
+      <label for="fosterSchools">Andrew Foster founded a total of how many schools for the Deaf in 13 African countries?</label><br>
+      <select id="fosterSchools" name="fosterSchools" onchange="checkAnswer(this.value)">
+         <option value="" disabled selected>Select an answer</option>
+         <option value="5">5</option>
+         <option value="18">18</option>
+         <option value="32">32</option>
+         <option value="50">50</option>
+      </select>
+      <br>
+
+      <p id="response2"></p><br>
+
+      <!-- Q5: Text area-->
+
+      <label for="message">What is the one thing discussed on this webpage that surprised you the most?</label><br>
+      <textarea name="message" id="message" rows="5" cols="30"></textarea>
+      <br>
+      <br>
+
+      <!-- Q6: 2nd new input type: range-->
+
+      <label for="rating">How likely are you to share this webpage with your friends and family? (0–10)</label><br>
+      <input type="range" id="rating" name="rating" min="0" max="10">
+      <br><br>
+
+      <!-- <input type="submit" value="Submit" onclick="feedback(event)"> -->
+
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+      <p id="response3"></p>
+
+
+   </form>
+   <br><br>
+
+   <footer class="backgroundImg" style="text-align:center;">
+      <p style="text-align:center;"><a href="#">Home</a> | <a href="#">About</a> | <a href="#">Services</a> | <a
+            href="#">News</a> | <a href="#">Privacy Policy</a> | <a href="#">Contact</a></p>
+      <br><br><br>
+      <p style="text-align:center;">Copyright &copy; - All rights reserved</p>
+   </footer>
+
+</body>
+
+</html>
