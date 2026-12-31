@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    
+<head>
+    <meta charset="UTF-8">
+    <title>That World And This</title>
+    <script src="jscripts.js" defer></script>
+    <link rel="stylesheet" href="jstyle.css">
+</head>
+
+<body>
+
+    <header class="headerContainer">
+
+        <h1>Bienvenidos a Ju&aacute;rez</h1>
+
+        <nav class="jmenu">
+            <ul>
+                <li><a href="juarezHome.html">Home</a></li>
+                <li><a href="juarezFood.html">Food</a></li>
+                <li><a href="juarezAttractions.html">Attractions</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+
+    <aside class="disclaimer">
+        <p>Throughout the website, various buttons display random jokes when clicked. The jokes aren’t related to Juárez! 
+            They're included to demonstrate how to use an API in a real website.
+            The jokes are provided by <a href="https://icanhazdadjoke.com/" target="_blank" rel="noopener noreferrer">icanhazdadjoke.com</a>.</p>
+    </aside>
+    <br>
+
+    <div class="wrapper">
+        <article class="asado">
+            <h2>Asado de Boda</h2>
+            <p>Asado de Boda is a traditional pork stew that is particularly popular in Ju&aacute;rez, often served at
+                festive gatherings. The dish features slow-cooked pork simmered in a rich, red chili and tomato sauce,
+                creating tender meat with deep, savory flavors. It is typically accompanied by rice and beans, making
+                for a hearty and comforting meal.</p>
+            <p>The preparation of Asado de Boda involves marinating pork with spices such as garlic, cumin, and oregano
+                before cooking it slowly to develop a complex flavor profile. The chili-based sauce adds a mild smoky
+                heat that balances the richness of the meat. This dish reflects the culinary traditions of northern
+                Mexico, with regional ingredients and methods.</p>
+
+            <img class="jAsado" src="jImages/jAsado.jpg" alt="Asado de Boda" width="150px">
+            <p>Families in Ju&aacute;rez take pride in their secret recipes for Asado de Boda, passing them down through
+                generations. It is not only a delicious meal but also a cultural symbol that brings people together
+                during celebrations. Visitors to the city can experience authentic versions in many traditional
+                restaurants.</p>
+
+            <p>Beyond its taste, Asado de Boda represents the social and familial bonds of Ju&aacute;rez. It is part of
+                the city’s identity and hospitality. Sampling this dish offers a glimpse into the local culture and
+                history.</p>
+        </article>
+
+        <article>
+            <h2>Burritos Ju&aacute;rez</h2>
+
+            <img class="jBurritos" src="jImages/jBurritos.jpg" alt="Burritos Ju&aacute;rez" width="150px">
+
+            <p>Burritos Ju&aacute;rez are a signature street food known for their generous portions and bold, fresh
+                flavors. These burritos typically feature grilled meats such as beef or chicken, combined with beans,
+                cheese, rice, and fresh vegetables, all wrapped in a large flour tortilla. They are popular among locals
+                as a quick yet satisfying meal.</p>
+
+            <p>What distinguishes Burritos Ju&aacute;rez from other regional burritos is their use of vibrant salsas and
+                freshly prepared ingredients, giving them a distinct taste. Many vendors add spicy sauces or pickled
+                jalape&ntilde;os to enhance flavor. The burritos are often served hot and are perfect for anyone seeking
+                authentic border cuisine.</p>
+
+            <p>Burritos Ju&aacute;rez have become famous beyond the city limits, celebrated for their heartiness and
+                balanced flavors. They reflect the blend of Mexican and Tex-Mex influences present in the region.
+                Additionally, many places offer variations including vegetarian and specialty fillings to suit diverse
+                tastes.</p>
+
+            <p>Eating a Burrito Ju&aacute;rez is not just about food—it’s a cultural experience. These burritos showcase
+                the city’s vibrant culinary scene and offer a glimpse into the fast-paced, flavorful lifestyle of the
+                border community.</p>
+        </article>
+
+        <article>
+            <h2>Menudo</h2>
+            <p>Menudo is a traditional Mexican soup widely enjoyed in Ju&aacute;rez, especially as a comforting weekend
+                brunch or a hangover remedy. This hearty dish consists of beef tripe cooked in a rich red chili broth
+                along with hominy, onions, and spices. Its bold flavors and nutritional richness make it a local
+                favorite.</p>
+
+            <img class=jMenudo src="jImages/jMenudo.jpg" alt="Menudo" width="150px">
+
+            <p>The slow cooking process softens the tripe and allows the spices and chilies to blend into a savory,
+                warming broth. Menudo is usually served with fresh lime wedges, chopped onions, and cilantro on the
+                side, allowing diners to customize their bowl. Warm corn tortillas are traditionally served alongside to
+                complete the meal.</p>
+
+            <p>In Ju&aacute;rez, Menudo is found in many local markets and specialty restaurants, often prepared
+                according to family recipes handed down through generations. It is commonly enjoyed during social
+                gatherings or special occasions, underscoring its cultural significance. Tourists often seek out Menudo
+                to experience authentic northern Mexican flavors.</p>
+
+            <p>More than just a dish, Menudo lovingly embodies the communal spirit and rich culinary heritage of
+                Ju&aacute;rez. Its careful preparation brings people together, reflecting the city’s deep-rooted
+                cultural traditions.</p>
+        </article>
+
+    </div> <!--end of class="wrapper"-->
+
+    <br>
+
+    <div class="jokeContainer"> 
+        <p class="searchInstruction">Enter a keyword to generate jokes—food, animals, etc. <br> Jokes not guaranteed.</p>
+      <!-- Search bar -->
+      <div class="searchBox">
+        <input type="text" id="searchInput" placeholder="Enter a keyword">
+        <button id="searchButton">Search</button>
+      </div>
+      <!-- Area to show jokes -->
+      <div id="jokeList"></div>
+    </div>
+    <br>
+
+    <article class="articleForm">
+        <form class="jform" method="post" action="">
+            <h3 class="jformTitle">Tell Us What You Think!</h3>
+            <fieldset>
+                <legend>Which dish would you most like to try?</legend>
+                <input type="radio" id="asado" name="food" value="asado">
+                <label for="asado">Asado de Boda (Pork stew)</label>
+                <br>
+                <input type="radio" id="burrito" name="food" value="burrito">
+                <label for=burrito>Burrito Ju&aacute;rez (Street-style burrito)</label>
+                <br>
+                <input type="radio" id="menudo" name="food" value="menudo">
+                <label for=menudo>Menudo (Hearty tripe soup)</label>
+            </fieldset>
+            <br>
+
+            <label for="flavorProfile">Choose the flavor profile you prefer:
+    </label><br>
+            <select id="flavorProfile" name="flavorProfile" >
+        <option value="richSavory">Rich and savory</option>
+        <option value="freshVibrant">Fresh and vibrant</option>
+        <option value="spicyBold">Spicy and bold</option>
+    </select>
+            <br><br>
+
+            <label for="rating">How likely are you to share these dishes with friends or family? (0 = Not at all, 5 = Definitely)</label>
+            <input type="range" id="rating" name="rating" min="0" max="5">
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <br>
+        </form>
+    </article>
+    <br>
+
+    <footer>
+        For more information, visit <a href="https://visitingmexico.com/chihuahua/ciudad-juarez/"
+            target="_blank">Visiting Ciudad Juarez</a>
+        <br>
+    Content created by OpenAI. (2025). ChatGPT (June 16, 2025 version) [Large language model]. https://chat.openai.com/chat
+    </footer>
+
+
+</body>
+
+</html>
