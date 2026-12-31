@@ -1,0 +1,86 @@
+/*CSS styles for index.html*/
+
+h1 {
+   text-align: center;
+   color: #800000;
+   text-transform: uppercase;
+}
+
+h2 {
+   background-color: #FFFFF0;
+   font-family: Papyrus, "Brush Script MT", Monaco;
+}
+
+p {
+   text-align: justify;
+   color: #B048B5;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+   text-indent: 40px;
+
+}
+
+/*Data Serialization: Deaf Resources in Southern California*/
+
+#deafResources table,
+#deafResources td {
+   border: solid 0.5px #B048B5;
+   border-collapse: collapse;
+   background-color: #F0FFFF;
+}
+
+#deafResources td {
+   text-align: center;
+   padding: 5px;
+}
+
+#deafResources caption {
+   font-family: Papyrus, "Brush Script MT", Monaco;
+   padding: 10px 0 15px 0;
+   text-align: left;
+   font-size: 1.2rem;
+   font-weight: bold;
+   background-color: transparent;
+}
+
+
+/*IMAGE STYLE CSS*/
+
+/*
+Float Image #1 to the right. 
+Float Image #2 to the left. 
+Float Image #3 to the right.  
+Adds a small margin on the one side that it is close to the text.
+Adds a different border (of your choosing) to each image.
+Adds a different border-radius to each image.*/
+
+.img-right1 {
+	float: right;
+	margin-left: 12px;
+	border: double 8px orange;
+	border-radius: 50%;
+}
+
+.img-left {
+	float: left;
+	margin-right: 12px;
+	border: dotted 5px green;
+	border-radius: 70% 30%;
+}
+
+.img-right2 {
+	float: right;
+	margin-left: 12px;
+	border: dashed 3px green;
+	border-radius: 20%;
+}
+
+/*Image #1 placed just above the footer is responsive.*/
+.img-last {
+	max-width: 100%;
+	height: auto;
+}
+
+.backgroundImg {
+	background-image: url("images/backgroundImg.JPG");
+}
+
