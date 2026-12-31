@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    
+<head>
+    <meta charset="UTF-8">
+    <title>That World And This</title>
+    <script src="jscripts.js" defer></script>
+    <link rel="stylesheet" href="jstyle.css">
+</head>
+
+<body>
+
+    <header class="headerContainer">
+        <h1>Bienvenidos a Ju&aacute;rez</h1>
+        <nav class="jmenu">
+            <ul>
+                <li><a href="juarezHome.html">Home</a></li>
+                <li><a href="juarezFood.html">Food</a></li>
+                <li><a href="juarezAttractions.html">Attractions</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+
+    <aside class="disclaimer">
+        <p>Throughout the website, various buttons display random jokes when clicked. The jokes aren’t related to Juárez! 
+            They're included to demonstrate how to use an API in a real website.
+            The jokes are provided by <a href="https://icanhazdadjoke.com/" target="_blank" rel="noopener noreferrer">icanhazdadjoke.com</a>.</p>
+    </aside>
+    <br>
+
+    <div class="wrapper">
+
+        <article class="history">
+            <h2>History</h2>
+
+            <p>Ju&aacute;rez was originally founded in 1659 as El Paso del Norte, serving as a vital crossing point
+                along the Rio Grande between Mexico and what is now the United States. Its location made it a strategic
+                trade and military post throughout colonial times and into the modern era. The city grew rapidly as
+                settlers, traders, and soldiers established communities in the area.</p>
+
+            <img class="jMap" src="jImages/jMap.jpg" alt="Map of Juarez" width="150px">
+
+            <p>The city’s name changed to Ciudad Ju&aacute;rez in honor of Benito Ju&aacute;rez, Mexico’s first
+                indigenous president, who played a key role in defending national sovereignty during the 19th century.
+                Ju&aacute;rez was also a center of conflict during the Mexican-American War and the Mexican Revolution,
+                witnessing battles and political upheaval.</p>
+
+            <p>Ju&aacute;rez’s evolution continued through the 20th century with rapid industrialization fueled by its
+                proximity to the United States. The growth of maquiladoras—factories assembling goods for
+                export—attracted workers and transformed the city’s social fabric. Despite periods of violence and
+                economic difficulties, Ju&aacute;rez remained resilient, rebuilding and modernizing its infrastructure.
+            </p>
+
+            <p>Today, Ciudad Ju&aacute;rez honors its past while focusing on economic development and social progress.
+                Historical sites and cultural festivals continue to celebrate Ju&aacute;rez’s rich heritage, making it a
+                destination for both education and tourism.</p>
+        </article>
+
+        <article class="Geography">
+            <h2>Geography</h2>
+            <p>Ju&aacute;rez lies directly across the Rio Grande from El Paso, Texas, making it one of the most
+                significant border cities between Mexico and the United States. Positioned on a high desert plateau,
+                Ju&aacute;rez occupies a flat to gently rolling terrain, with elevations averaging around 1,130 meters
+                (3,700 feet) above sea level.</p>
+
+            <p>The region surrounding Ciudad Ju&aacute;rez is part of the Chihuahuan Desert, the largest desert in North
+                America. As such, the natural landscape consists of arid plains dotted with scrub vegetation, cacti, and
+                rugged mountain ranges visible in the distance, including the Sierra de Ju&aacute;rez.</p>
+
+            <img class="jSandDunes" src="jImages/jSandDunes.jpg" alt="Sand Dunes in Juarez" width="150px">
+
+            <p>Ju&aacute;rez experiences a desert climate characterized by hot summers and mild winters. Summer
+                temperatures frequently exceed 100&deg;F (38&deg;C), with June and July being the hottest months.
+                Winters are generally dry and cool, with daytime temperatures averaging in the mid-50s&deg;F (13&deg;C),
+                though nights can occasionally dip below freezing. Rainfall is sparse, averaging around 9 inches (230
+                mm) per year, and mostly occurs during the late summer months in short, intense bursts.</p>
+
+            <p>Due to its geographical position and climate, Ju&aacute;rez faces unique challenges, including water
+                scarcity and air quality issues. Nonetheless, the development has transformed the city into a dynamic
+                cross-border zone, blending Mexican and American influences in its urban landscape and economy.</p>
+
+
+        </article>
+
+
+        <article class="economy">
+            <h2>Economy</h2>
+
+            <img class="jEcon" src="jImages/jEconomy.jpg" alt="Industrial Park in Juarez" width="150px">
+
+            <p>Ju&aacute;rez’s economy is driven primarily by its manufacturing sector, with numerous maquiladoras
+                producing goods for export. These factories employ tens of thousands of workers in industries such as
+                electronics, automotive parts, and aerospace components. The availability of skilled labor and proximity
+                to the U.S. market make Ju&aacute;rez an attractive location for foreign investment.</p>
+
+            <p>Trade and logistics also play significant roles in the city’s economy due to its border location. The
+                customs and transportation infrastructure supports the efficient movement of goods across the border,
+                boosting commercial activity. Retail businesses and services cater both to local residents and the large
+                cross-border workforce, creating a diverse economic ecosystem.</p>
+
+            <p>The city’s economy has faced challenges including competition from other manufacturing hubs and local
+                security issues. Nonetheless, government programs and private initiatives have aimed to improve business
+                conditions and support economic diversification. </p>
+
+            <p>Ju&aacute;rez continues to adapt and grow economically. Its status as a major border manufacturing and
+                trade center ensures it will remain a key player in the regional economy. Efforts to balance industrial
+                growth with social well-being and environmental sustainability are ongoing priorities for local leaders.
+            </p>
+        </article>
+
+    </div> <!--end of class="wrapper"-->
+    <br>
+
+    <div class="jokeContainer">
+        <button id="jokeButton1" class="jokeButton">Click to get a joke!</button>
+        <p id="jokeText1" class="jokeText"></p>
+    </div>
+    <br>
+
+    <article class="articleTable">
+        <h3 class="jtableTitle">Ju&aacute;rez – Fun Facts & Key Highlights</h3>
+        <table class="jtable">
+            <thead>
+                <tr>
+                    <th>What to Know</th>
+                    <th>Fun Facts & Highlights</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Big Moment</td>
+                    <td>A central stage for the Mexican-American War and the Mexican Revolution.</td>
+                </tr>
+
+                <tr>
+                    <td>How It Grew</td>
+                    <td>Boomed with factories (maquiladoras) thanks to its spot on the U.S. border.</td>
+                </tr>
+
+                <tr>
+                    <td>Significance</td>
+                    <td>A vital hub for exports, trade, and cross-border business.</td>
+                </tr>
+
+                <tr>
+                    <td>Tough Spots</td>
+                    <td>Has faced challenges like economic shifts and safety issues—but keeps bouncing back.</td>
+                </tr>
+
+                <tr>
+                    <td>Culture Vibes</td>
+                    <td>Home to rich traditions, local festivals, and a mix of Mexican and American influences.</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </article>
+    <br>
+
+    <footer>
+        For more information, visit <a href="https://visitingmexico.com/chihuahua/ciudad-juarez/"
+            target="_blank">Visiting Ciudad Juarez</a>
+        <br>
+    Content created by OpenAI. (2025). ChatGPT (June 16, 2025 version) [Large language model]. https://chat.openai.com/chat
+    </footer>
+
+</body>
+
+
+</html>
