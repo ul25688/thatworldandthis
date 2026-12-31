@@ -1,0 +1,38 @@
+<deafResources>
+
+  <organization>
+    <name>National Center on Deafness (NCOD) – California State University, Northridge (CSUN)</name>
+    <category>Education</category>
+    <purpose>Provides communication access, leadership opportunities, scholarships, and direct communication classes for CSUN students who are Deaf and hard of hearing</purpose>
+    <contact>ncod@csun.edu</contact>
+  </organization>
+
+  <organization>
+    <name>Southern California Registry of Interpreters for the Deaf</name>
+    <category>Interpreter Resources</category>
+    <purpose>Offers education and development for interpreters, responds to community needs, and advocates for high standards in sign and spoken language interpreting</purpose>
+    <contact>president@scrid.org</contact>
+  </organization>
+
+  <organization>
+    <name>Disability Rights California – Los Angeles Office</name>
+    <category>Advocacy</category>
+    <purpose>Defends, advances, and strengthens the rights and opportunities of people with disabilities</purpose>
+    <contact>Sam.Mickens@disabilityrightsca.org</contact>
+  </organization>
+
+  <organization>
+    <name>Holy Angels Catholic Church of the Deaf</name>
+    <category>Spirituality</category>
+    <purpose>Provides a place for worship, prayer and gathering for Deaf people and their families of Los Angeles</purpose>
+    <contact>info@hacofthedeaf.org</contact>
+  </organization>
+
+  <organization>
+    <name>Deaf West Theatre</name>
+    <category>Entertainment</category>
+    <purpose>Engages artists and audiences in unparalleled theater experiences inspired by Deaf culture and the expressive power of sign language</purpose>
+    <contact>info@deafwest.org</contact>
+  </organization>
+
+</deafResources>
