@@ -1,0 +1,32 @@
+[
+    {
+        "Name": "<a href='https://www.csun.edu/ncod' target='_blank'> National Center on Deafness (NCOD) – California State University, Northridge (CSUN)</a>",
+        "Category": "Education",
+        "Purpose": "Provides communication access, leadership opportunities, scholarships, and direct communication classes for CSUN students who are Deaf and hard of hearing",
+        "Contact": "ncod@csun.edu"
+    },
+    {
+        "Name": "<a href='https://www.scrid.org/' target='_blank'>Southern California Registry of Interpreters for the Deaf</a>",
+        "Category": "Interpreter Resources",
+        "Purpose": "Offers education and development for interpreters, responds to community needs, and advocates for high standards in sign and spoken language interpreting",
+        "Contact": "president@scrid.org"
+    },
+    {
+        "Name": "<a href='https://www.disabilityrightsca.org/' target='_blank'>Disability Rights California – Los Angeles Office</a>",
+        "Category": "Advocacy",
+        "Purpose": "Defends, advances, and strengthens the rights and opportunities of people with disabilities",
+        "Contact": "Sam.Mickens@disabilityrightsca.org"
+    },
+    {
+        "Name": "<a href='https://hacofthedeaf.org/' target='_blank'>Holy Angels Catholic Church of the Deaf</a>",
+        "Category": "Spirituality",
+        "Purpose": "Provides a place for worship, prayer and gathering for Deaf people and their families of Los Angeles",
+        "Contact": "info@hacofthedeaf.org"
+    },
+    {
+        "Name": "<a href='https://www.deafwest.org' target='_blank'>Deaf West Theatre</a>",
+        "Category": "Entertainment",
+        "Purpose": "Engages artists and audiences in unparalleled theater experiences inspired by Deaf culture and the expressive power of sign language",
+        "Contact": "info@deafwest.org"
+    }
+]
